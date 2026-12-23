@@ -1,0 +1,27 @@
+# Build outputs
+build/
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+build.ninja
+.ninja_*
+Makefile
+*.o
+*.a
+*.so
+*_autogen/
+install_manifest.txt
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Runtime logs
+logs/
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
